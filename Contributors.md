@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Contributors</h1>
+<!--StartFragment--><html><head></head><body>
 <p>All contributors are students in SOFTENG 310 at the University of Auckland, Semester 2, 2026.</p>
 
 | Name | GitHub username | Role in the team |
