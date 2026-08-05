@@ -10,7 +10,7 @@
 
 I want to… | Go to
 -- | --
-Understand how we run the project (issues, reviews, merges) | [Project Management](link)
+Understand how we run the project (issues, reviews, merges) | [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management)
 See who is on the team | [Contributors](link)
 Contribute code or docs | [Contributor Guidelines]
 Read our meeting records | [Meeting Minutes](link)
