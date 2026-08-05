@@ -1,7 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-<p>The team meets weekly. Minutes are recorded here. Any decision that changes how the project is managed is also reflected on the [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management) page, and any discussion about a specific issue, pull request or commit is additionally recorded as a comment on that issue/PR/commit, clearly marked as a record of a group meeting discussion.</p>
+The team meets weekly. Minutes are recorded here. Any decision that changes how the project is managed is also reflected on the [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management) page, and any discussion about a specific issue, pull request or commit is additionally recorded as a comment on that issue/PR/commit, clearly marked as a record of a group meeting discussion.
+
 <p><strong>Standing meeting:</strong> Mondays, 2:00 PM - Level 3, Engineering Building and online.</p>
 <hr>
 <h2>Week 2 - 28 July 2026, 2:00 PM</h2>
