@@ -1,0 +1,28 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Grocery Price Comparison: Project Wiki</h1>
+<p>Welcome to Team 4 the Win</strong>'s wiki!</p>
+<p>This project is associated with the University of Auckland, <strong>SOFTENG 310: Software Evolution and Maintenance</strong>, Semester 2, 2026.</p>
+<h2>What this project is</h2>
+<p>A grocery price comparison application that lets shoppers search for a grocery item and compare its price across multiple supermarkets, so they can see where a product, or a whole shopping list is cheapest.</p>
+<p>Built in <strong>Java</strong>, with <strong>CSS</strong> for styling and <strong>Figma</strong> used for front-end design work. Where AI features are used, they are used responsibly and documented in the relevant issue.</p>
+<h2>Where to find things</h2>
+
+I want to… | Go to
+-- | --
+Understand how we run the project (issues, reviews, merges) | [Project Management](link)
+See who is on the team | [Contributors](link)
+Contribute code or docs | [Contributor Guidelines]
+Read our meeting records | [Meeting Minutes](link)
+Report a bug | [Bug Report]
+Request a feature or create an issue | [Issue Template]
+
+## Quick links
+
+- **Repository:** [SOFTENG-310-Group-4/Project-A1-310-Group-4](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4)
+- **Course:** SOFTENG 310, University of Auckland
+- **Team size:** 6
+- **Language / stack:** Java, CSS, Figma (design), Maven for dependency management
+- **Licence:** [MIT](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/LICENSE)
+- **Current release:** [vX.X.X]
+
