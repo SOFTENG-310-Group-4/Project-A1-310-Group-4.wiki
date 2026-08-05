@@ -19,7 +19,7 @@
 
 ## Merge access
 
-All team members have merge access. No pull request may be merged without an approving review from another team member. See [Project Management(https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management)].
+All team members have merge access. No pull request may be merged without an approving review from another team member. See [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management).
 
 ## Getting in touch
 
