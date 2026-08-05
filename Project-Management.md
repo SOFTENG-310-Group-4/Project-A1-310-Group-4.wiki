@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Project Management</h1>
+<!--StartFragment--><html><head></head><body>
 <p>How this project is run. Contributor  and coding instructions live in <a href="Link">Contributor Guidelines</a>, this page records the team's <strong>process decisions</strong>.</p>
 
 <h2>Development workflow</h2>
