@@ -19,8 +19,8 @@
 
 ## Merge access
 
-All team members have merge access. No pull request may be merged without an approving review from another team member. See [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management)].
+All team members have merge access. No pull request may be merged without an approving review from another team member. See [Project Management(https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management)].
 
 ## Getting in touch
 
-Team contribution happens in GitHub issue and pull request comments so that it is visible to everyone. Weekly meetings are recorded in [[Meeting Minutes](Link)](Meeting-Minutes).
+Team contribution happens in GitHub issue and pull request comments so that it is visible to everyone. Weekly meetings are recorded in [[Meeting Minutes](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Meeting-Minutes)].
