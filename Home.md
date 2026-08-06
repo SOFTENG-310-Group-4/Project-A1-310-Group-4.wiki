@@ -21,6 +21,7 @@ See workflow mistakes we made and fixed | [Mistakes and Lessons Learned](https:/
 ## Quick links
 
 - **Repository:** [SOFTENG-310-Group-4/Project-A1-310-Group-4](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4)
+- **ReadMe:** [Here](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/README.md)
 - **Course:** SOFTENG 310, University of Auckland
 - **Team size:** 6
 - **Language / stack:** Java, CSS, Figma (design), Maven for dependency management
