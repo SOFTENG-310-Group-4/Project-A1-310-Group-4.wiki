@@ -2,7 +2,7 @@ The team is learning the required GitHub workflow during this project. Where we 
  
 ## Log
  
-### 6 August 2026: Pull requests merged without a formal approving review
+### 6th August 2026: Pull requests merged without a formal approving review
 
 **What happened:** Two pull requests were merged after a team member left a comment on them, but without an approving review being submitted through GitHub's review interface.
 
@@ -24,3 +24,16 @@ Things the team agreed to be careful about, based on the workflow requirements:
 - Squash commits and resolve conflicts before merging, not after.
 - Rebase onto `upstream/main` regularly rather than at the end of a long running branch.
 - Only one claimed open issue per person at a time.
+
+### 6th August 2026 - Issue closed accidentally when a pull request was merged
+
+**What happened:** Issue was closed automatically when pull request was merged, even though the work described in the issue was not finished.
+
+**Why:** The pull request referenced the issue using a closing keyword in its description. GitHub treats these keywords as an instruction to close the linked issue the moment the pull request merges into the default branch. The pull request only covered part of the issue, so the closure was premature.
+
+**Impact:** The issue disappeared from the open list and the remaining work was briefly untracked. This was before coding stage, so no code was affected.
+
+**Corrective action:**
+1. Reopened documentation issue and added a comment recording why it was closed early and what work remains.
+2. Agreed that closing keywords (`closes`, `fixes`, `resolves`) are only used when a pull request completes an issue in full. 
+3. Agreed that large issues are split into smaller issues up front, so that each pull request maps to exactly one issue it can genuinely close.
