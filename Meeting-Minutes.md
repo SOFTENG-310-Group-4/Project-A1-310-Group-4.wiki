@@ -4,7 +4,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 2 - 28 July 2026, 2:00 PM (online)
+## Week 2 - 28th July 2026, 2:00 PM (online)
  
 **Absences:** None recorded
  
@@ -29,7 +29,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 3 - 4 August 2026, 2:00 PM (Level 3 Engineering and online)
+## Week 3 - 4th August 2026, 2:00 PM (Level 3 Engineering and online)
  
 **Absences:** None recorded
  
