@@ -16,7 +16,7 @@ Contribute code or docs | [Contributor Guidelines]
 Read our meeting records | [Meeting Minutes](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Meeting-Minutes)
 Report a bug | [Bug Report]
 Request a feature or create an issue | [Issue Template]
-See workflow mistakes we made and fixed | [Mistakes and Lessons Learned]
+See workflow mistakes we made and fixed | [Mistakes and Lessons Learned](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Mistakes-and-Lessons-Learned)
 
 ## Quick links
 
