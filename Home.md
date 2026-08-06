@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Grocery Price Comparison: Project Wiki</h1>
+<!--StartFragment--><html><head></head><body><h1>Grocerfy 🛒 | Project Wiki</h1>
 <p>Welcome to Team 4 the Win</strong>'s wiki!</p>
 <p>This project is associated with the University of Auckland, <strong>SOFTENG 310: Software Evolution and Maintenance</strong>, Semester 2, 2026.</p>
 <h2>What this project is</h2>
