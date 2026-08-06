@@ -57,7 +57,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 3 - 6 August 2026, 3:00 PM (Level 3 Engineering and online)
+## Week 3 - 6th August 2026, 3:00 PM (Level 3 Engineering and online)
  
 **Absences:** Tevita
  
