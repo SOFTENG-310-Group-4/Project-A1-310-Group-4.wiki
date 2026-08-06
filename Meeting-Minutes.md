@@ -1,50 +1,45 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-<p>The team meets weekly. Minutes are recorded here. Any decision that changes how the project is managed is also reflected on the <a href="https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management">Project Management</a> page, and any discussion about a specific issue, pull request or commit is additionally recorded as a comment on that issue/PR/commit, clearly marked as a record of a group meeting discussion.</p>
-<p><strong>Standing meeting:</strong> Mondays, 2:00 PM - Level 3, Engineering Building and online.</p>
-<hr>
-<h2>Week 2 - 28 July 2026, 2:00 PM</h2>
-<strong>Absences:</strong> None recorded</p>
-<h3>Agenda</h3>
-<ul>
-<li>Team name</li>
-<li>Software project - functionalities and tech stack</li>
-<li>Team agreement rundown</li>
-<li>GitHub repository creation</li>
-</ul>
-<h3>Deadlines discussed</h3>
-<ul>
-<li>Project proposal due Friday 31 July 2026, 6:00 PM</li>
-</ul>
-<h3>Decisions and completed items</h3>
-<ul>
-<li>Agreed to go forward with the <strong>Grocery Price Comparison</strong> project.</li>
-<li><strong>Tech stack:</strong> Java. CSS and Figma for the front end. AI may be integrated into the product, to be used responsibly.</li>
-<li>Team agreement completed by all members.</li>
-<li>Shared group GitHub repository created; all members to fork it and work from forks.</li>
-</ul>
-<h3>Actions</h3>
-
-Action | Owner | Due
--- | -- | --
-Finalise project proposal document | Whole team | 31 Jul
-Confirm team name | Whole team | 31 Jul
-
-<h2>Week 3 - 4th August 2026, 2:00 PM</h2>
-
+The team meets weekly. Minutes are recorded here. Any decision that changes how the project is managed is also reflected on the [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management) page, and any discussion about a specific issue, pull request or commit is additionally recorded as a comment on that issue/PR/commit, clearly marked as a record of a group meeting discussion.
+ 
+**Standing meeting:** Mondays, 2:00 PM — Level 3, Engineering Building and online. Additional meetings are called as needed and recorded here the same way.
+ 
+---
+ 
+## Week 2 - 28 July 2026, 2:00 PM (online)
+ 
 **Absences:** None recorded
-
+ 
+### Agenda
+- Team name
+- Software project — functionalities and tech stack
+- Team agreement rundown
+- GitHub repository creation
+### Deadlines discussed
+- Project proposal due Friday 31 July 2026, 6:00 PM
+### Decisions and completed items
+- Agreed to go forward with the **Grocery Price Comparison** project.
+- **Tech stack:** Java. CSS and Figma for the front end. AI may be integrated into the product, to be used responsibly.
+- Team agreement completed by all members.
+- Shared group GitHub repository created; all members to fork it and work from forks.
+### Actions
+ 
+| Action | Owner | Due |
+|---|---|---|
+| Finalise project proposal document | Whole team | 31 Jul |
+| Confirm team name | Whole team | 31 Jul |
+ 
+---
+ 
+## Week 3 - 4 August 2026, 2:00 PM (Level 3 Engineering and online)
+ 
+**Absences:** None recorded
+ 
 ### Agenda
 - Task discussion
 - Task distribution
-
 ### Deadlines discussed
 - Assignment 1 due 21 August 2026, 6:00 PM
-
 ### Decisions and completed items
 - Documentation tasks distributed, all due **5:00 PM Wednesday 5 August 2026**:
-
 | Task | Owner |
 |---|---|
 | Licence, plus floating support | Taka |
@@ -53,10 +48,39 @@ Confirm team name | Whole team | 31 Jul
 | Bug report template | Wayne |
 | README | Bryan |
 | Contributor guidelines | Jeffrey |
-
+ 
 ### Actions
+ 
 | Action | Owner | Due |
 |---|---|---|
 | Complete assigned documentation tasks | All | 5 Aug, 5:00 PM |
+ 
+---
+ 
+## Week 3 - 6 August 2026, 3:00 PM (Level 3 Engineering and online)
+ 
+**Absences:** Tevita
+ 
+### Agenda
+- Task check and discussion
+- Project discussion
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+### Decisions and completed items
+- Reviewed progress on the documentation tasks assigned on 4 August.
+- **Pull request workflow solidified.** Confirmed that approval means submitting a review with the **Approve** option selected, a comment on a pull request is not an approval. Repository permissions were adjusted so all members can submit reviews and merge once approval is given. See [Mistakes and Lessons Learned](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Mistakes-and-Lessons-Learned).
+- Agreed to use a mock database for A1. Integrating real price sources is deferred to A2 and will be raised as an `A2` issue.
+- Agreed to begin implementation, starting with the search and price comparison features.
+ 
+### Actions
 
-
+| Action | Owner | Due |
+|---|---|---|
+| Update the wiki with current decisions and meeting minutes | Mansher | Ongoing |
+| Write the Code of Conduct | Tevita | 11/08/26 |
+| Write the Contributor Guidelines | Jeffrey | 11/08/26 |
+| Project coding - Java backend | Taka, Wayne, Bryan | 11/08/26 |
+| Familiarise yourself with React.js ahead of front-end work | All | 11/08/26 |
+| Create issues for the mock database and seed dataset | All | 11/08/26 |
+| Create issues for the search and comparison features | All | 11/08/26 |
+---
