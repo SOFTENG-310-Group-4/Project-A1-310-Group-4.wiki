@@ -2,7 +2,7 @@ The team is learning the required GitHub workflow during this project. Where we 
  
 ## Log
  
-### 5 August 2026: Pull requests merged without a formal approving review
+### 6 August 2026: Pull requests merged without a formal approving review
 
 **What happened:** Two pull requests were merged after a team member left a comment on them, but without an approving review being submitted through GitHub's review interface.
 
