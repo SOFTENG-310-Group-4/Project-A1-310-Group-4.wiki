@@ -15,7 +15,7 @@ See who is on the team | [Contributors](https://github.com/SOFTENG-310-Group-4/P
 Contribute code or docs | [Contributor Guidelines](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/CONTRIBUTING.md)
 Read our meeting records | [Meeting Minutes](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Meeting-Minutes)
 Report a bug | [Bug Report]
-Request a feature or create an issue | [Issue Template]
+Request a feature or create an issue | [Issue Template](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/ISSUE_TEMPLATE.md)
 See workflow mistakes we made and fixed | [Mistakes and Lessons Learned](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Mistakes-and-Lessons-Learned)
 
 ## Quick links
