@@ -12,6 +12,7 @@ I want to… | Go to
 -- | --
 Understand how we run the project (issues, reviews, merges) | [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management)
 See who is on the team | [Contributors](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Contributors)
+See how to contribute | [Contributing](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/CONTRIBUTING.md) 
 Contribute code or docs | [Contributor Guidelines](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/CONTRIBUTING.md)
 Read our meeting records | [Meeting Minutes](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Meeting-Minutes)
 Report a bug | [Bug Report]
