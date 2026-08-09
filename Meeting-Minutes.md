@@ -102,3 +102,21 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 - Agreed an internal cut-off of **20 August 2026** for project work, aiming for 19 August, to leave time before the 21 August submission deadline for the release, release notes and final documentation checks.
 - **Focus for the coming week:** backend implementation, with particular attention to code documentation and readability.
 - Discussed the database structure for the mock dataset, specifically how food items should be represented where quantities differ, per kilogram versus per item, so that prices remain comparable across retailers.
+
+---
+
+## Week 3 - 9th August 2026, 2:00 PM (online)
+
+**Absences:** Tevita
+
+### Agenda
+- Task check and discussion
+- Project discussion
+
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+
+### Decisions and completed items
+- **Database structure completed**
+- **Front-end tasks defined and distributed** among the team.
+- Agreed to aim for working communication between the front end and back end before **17 August 2026**, leaving time to integrate and test ahead of the 20 August internal cut-off.
