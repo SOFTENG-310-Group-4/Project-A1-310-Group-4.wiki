@@ -120,3 +120,41 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 - **Database structure completed**
 - **Front-end tasks defined and distributed** among the team.
 - Agreed to aim for working communication between the front end and back end before **17 August 2026**, leaving time to integrate and test ahead of the 20 August internal cut-off.
+
+---
+
+## Week 4 - 10th August 2026, 2:00 PM (in person)
+
+**Absences:** None recorded
+
+### Agenda
+- Task check and discussion
+- Project discussion
+
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+
+### Decisions and completed items
+- Reviewed progress on front-end and back-end tasks assigned on 9 August.
+- **Agreed to integrate Sonar into the project**, with Taka to lead the setup. 
+
+---
+
+## Week 4 - 11th August 2026, 2:00 PM (online and in person)
+
+**Absences:** None recorded
+
+### Agenda
+- Task check and discussion
+- Project discussion
+
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+
+### Decisions and completed items
+- Agreed that commits currently grouped together will be broken down so that each maps to its own issue, keeping the link between issues, commits and pull requests clear.
+- Agreed to merge the back end dietary preferences work, the front-end side of dietary preferences will be discussed at a later meeting.
+- Web design work is deferred until after the Sonar setup is complete, then picked up by Taka.
+- Agreed to review the bug report template.
+- Agreed on an approach for the pull request currently blocked by a Sonar issue, once a fix is found, close the existing pull request and open a new one containing the fixed commit.
+- Raised the need to define A2 issues and record them on GitHub, so the scope left for the next team is visible.
