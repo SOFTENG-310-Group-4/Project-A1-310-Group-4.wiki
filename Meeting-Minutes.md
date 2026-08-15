@@ -140,8 +140,6 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
----
-
 ## Week 4 - 11th August 2026, 2:00 PM (online and in person)
 
 **Absences:** None recorded
