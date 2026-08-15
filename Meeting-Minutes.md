@@ -140,6 +140,8 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
+---
+
 ## Week 4 - 11th August 2026, 2:00 PM (online and in person)
 
 **Absences:** None recorded
@@ -153,8 +155,72 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ### Decisions and completed items
 - Agreed that commits currently grouped together will be broken down so that each maps to its own issue, keeping the link between issues, commits and pull requests clear.
-- Agreed to merge the back end dietary preferences work, the front-end side of dietary preferences will be discussed at a later meeting.
+- Agreed to merge the back-end dietary preferences work, with the front-end side of dietary preferences also taken on by Mansher.
 - Web design work is deferred until after the Sonar setup is complete, then picked up by Taka.
 - Agreed to review the bug report template.
-- Agreed on an approach for the pull request currently blocked by a Sonar issue, once a fix is found, close the existing pull request and open a new one containing the fixed commit.
+- Agreed on an approach for the pull request currently blocked by a Sonar issue: once a fix is found, close the existing pull request and open a new one containing the fixed commit.
 - Raised the need to define A2 issues and record them on GitHub, so the scope left for the next team is visible.
+- Raised the need for A1 test cases, as all additions or modifications to code must have associated tests.
+
+### Actions
+
+| Action | Owner |
+|---|---|
+| Break existing commits down into separate issues | Wayne |
+| Merge the back-end dietary preferences work | Mansher |
+| Implement front-end dietary preferences | Mansher |
+| Complete the Sonar setup, then begin web design | Taka |
+| Review the bug report template | Everyone |
+| Close the blocked pull request and reopen with the Sonar fix | Everyone |
+| Draft A2 issues and add them to GitHub with the `A2` label | Everyone |
+| Write test cases for A1 features | Everyone |
+
+---
+
+## Week 4 - 13th August 2026, 2:00 PM (online)
+
+**Absences:** Mansher, Jeffrey
+
+### Agenda
+- Documentation plan and ownership
+- Merge conflicts and front-end contribution
+- Sonar and Snyk setup
+- Wrapping up A1
+- Code readability and maintainability
+- Test coverage
+- Generating A2 issues
+
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+
+### Decisions and completed items
+- **Snyk set up** by Taka.
+- **Sonar** still to be fixed, Taka to resolve the outstanding setup issues.
+- **Documentation ownership confirmed**, checked against the assignment description and past repositories to make sure the requirements are being met in full:
+
+| Document | Owner |
+|---|---|
+| README | Bryan |
+| Contributor Guidelines | Jeffrey |
+| GitHub wiki | Everyone |
+
+- Agreed that Bryan, Wayne and Tevita will resolve the outstanding merge conflicts and front-end contribution.
+- Agreed that Mansher takes the front-end dietary filter as part of wrapping up A1.
+- Agreed that improving code readability and maintainability is everyone's responsibility, not a single owner's.
+- Identified that test coverage is incomplete. A test case is needed for every functionality, and existing tests should be improved. Known gap: the virtual cart add and remove functions.
+- Agreed that everyone generates A2 ideas before Monday, to be raised as issues on GitHub. Not every issue needs to be completed during A1, and a suitable number should be left open for the next team.
+
+### Actions
+
+| Action | Owner |
+|---|---|
+| Write the README | Bryan |
+| Write the Contributor Guidelines | Jeffrey |
+| Maintain the GitHub wiki | Everyone |
+| Resolve merge conflicts and complete the front-end contribution | Bryan, Wayne, Tevita |
+| Fix the Sonar setup | Taka |
+| Begin Snyk configuration and review its pull requests | Taka |
+| Implement the front-end dietary filter | Mansher |
+| Add test cases for the virtual cart add/remove functions | Everyone |
+| Review and improve existing test cases | Everyone |
+| Generate A2 issue ideas and add them to GitHub | Everyone, before Monday |
