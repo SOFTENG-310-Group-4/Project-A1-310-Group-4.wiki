@@ -22,7 +22,7 @@
 Contributions are listed by member, with the associated issue numbers. Where more than one person worked on an issue, all contributors are listed.
 
 ### Taka: 
-- **Documentation:** Licence (#1), custom label explanation added to the contributor guidelines (#51)
+- **Documentation:** Licence (#1), added `refactor` and `test coverage` labels and documented them in the contributor guidelines (#51, #52)
 - **Backend:** Seed data, 30-50 NZ grocery items across Woolworths, PAK'nSAVE and New World, with dietary tags (#10)
 - **Tooling:** Snyk setup, Sonar setup
 
@@ -43,7 +43,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 ### Bryan: 
 - **Documentation:** README (#1), relocated the bug report template to the correct folder (#11)
 - **Backend:** Initial Spring Boot project setup, Java 17, package structure (#6); fixed server-side compilation failure (#38)
-- **Frontend:** Initial Vite + React project setup in `client` (#16)
+- **Frontend:** Initial Vite + React project setup in `client` (#16, refactored into single components, separating data fetching, cart state and basket sync (#53)
 
 ### Jeffrey: 
 - **Documentation:** Contributor guidelines (#1)
@@ -59,8 +59,8 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 | Issue template fixes | #11, #13 | Bryan, Wayne |
 | Product search and dietary filtering | #14, #32 | Mansher |
 | Cart and price comparison | #15, #33 | Wayne |
-| Frontend setup and product display | #16, #31 | Bryan, Tevita |
-| Contributor guidelines and label documentation | #1, #52 | Jeffrey, Taka |
+| Frontend setup and product display and refactor | #16, #31, #53 | Bryan, Tevita |
+| Contributor guidelines and label documentation | #1, #51, #52 | Jeffrey, Taka |
 
 ## Merge access
 
