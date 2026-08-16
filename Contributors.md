@@ -17,6 +17,51 @@
 <p>Roles above describe the <strong>documentation</strong> task each member owned. Everyone contributes code, reviews pull requests, and takes part in issues.</p>
 </blockquote>
 
+## Contributions
+
+Contributions are listed by member, with the associated issue numbers. Where more than one person worked on an issue, all contributors are listed.
+
+### Taka: 
+- **Documentation:** Licence (#1), custom label explanation added to the contributor guidelines (#52)
+- **Backend:** Seed data, 30-50 NZ grocery items across Woolworths, PAK'nSAVE and New World, with dietary tags (#10)
+- **Tooling:** Snyk setup, Sonar setup
+
+### Mansher: 
+- **Documentation:** Wiki setup and all wiki pages (#1)
+- **Backend:** Product search endpoint with name and dietary tag filtering (#14)
+- **Frontend:** Dietary filter checkbox grid (#32)
+
+### Tevita: 
+- **Documentation:** Feature request and issue templates (#1)
+- **Frontend:** Product display container component (#31)
+
+### Wayne: 
+- **Documentation:** Bug report template (#1), fixed template detection so it appears when creating an issue (#13)
+- **Backend:** Cart price comparison across supermarkets, including stock availability and cheapest basket logic (#15)
+- **Frontend:** Virtual cart display with add and remove quantity (#33)
+
+### Bryan: 
+- **Documentation:** README (#1), relocated the bug report template to the correct folder (#11)
+- **Backend:** Initial Spring Boot project setup, Java 17, package structure (#6); fixed server-side compilation failure (#38)
+- **Frontend:** Initial Vite + React project setup in `client` (#16)
+
+### Jeffrey: 
+- **Documentation:** Contributor guidelines (#1)
+- **Backend:** JPA entity models, `Product`, `StorePrice` and related entities, with initial example rows (#9)
+
+## Contributions by feature
+
+| Feature | Issues | Contributors |
+|---|---|---|
+| Project documentation | #1 | Whole team |
+| Backend project setup | #6, #38 | Bryan |
+| Data model and seed data | #9, #10 | Jeffrey, Taka |
+| Issue template fixes | #11, #13 | Bryan, Wayne |
+| Product search and dietary filtering | #14, #32 | Mansher |
+| Cart and price comparison | #15, #33 | Wayne |
+| Frontend setup and product display | #16, #31 | Bryan, Taka |
+| Contributor guidelines and label documentation | #1, #52 | Jeffrey, Taka |
+
 ## Merge access
 
 All team members have merge access. No pull request may be merged without an approving review from another team member. See [Project Management](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/Project-Management).
