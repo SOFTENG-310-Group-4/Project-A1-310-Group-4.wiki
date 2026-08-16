@@ -22,7 +22,7 @@
 Contributions are listed by member, with the associated issue numbers. Where more than one person worked on an issue, all contributors are listed.
 
 ### Taka: 
-- **Documentation:** Licence (#1), custom label explanation added to the contributor guidelines (#52)
+- **Documentation:** Licence (#1), custom label explanation added to the contributor guidelines (#51)
 - **Backend:** Seed data, 30-50 NZ grocery items across Woolworths, PAK'nSAVE and New World, with dietary tags (#10)
 - **Tooling:** Snyk setup, Sonar setup
 
