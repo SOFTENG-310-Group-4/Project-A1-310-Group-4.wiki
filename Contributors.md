@@ -59,7 +59,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 | Issue template fixes | #11, #13 | Bryan, Wayne |
 | Product search and dietary filtering | #14, #32 | Mansher |
 | Cart and price comparison | #15, #33 | Wayne |
-| Frontend setup and product display | #16, #31 | Bryan, Taka |
+| Frontend setup and product display | #16, #31 | Bryan, Tevita |
 | Contributor guidelines and label documentation | #1, #52 | Jeffrey, Taka |
 
 ## Merge access
