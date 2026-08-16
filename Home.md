@@ -21,12 +21,12 @@ See workflow mistakes we made and fixed | [Mistakes and Lessons Learned](https:/
 
 ## Quick links
 
-- **Repository:** [SOFTENG-310-Group-4/Project-A1-310-Group-4](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4)
+- [Repository](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4)
 - [README](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/README.md)
 - [Code of Conduct](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/CODE_OF_CONDUCT.md)
 - **Course:** SOFTENG 310, University of Auckland
 - **Team size:** 6
 - **Language / stack:** Java, CSS, Figma (design), Maven for dependency management
-- **Licence:** [MIT](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/LICENSE)
+- [Licence](https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/LICENSE)
 - **Current release:** [vX.X.X]
 
