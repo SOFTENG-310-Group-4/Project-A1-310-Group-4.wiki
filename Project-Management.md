@@ -71,8 +71,6 @@ Default GitHub labels are used as intended. Our additional custom labels:
 |---|---|
 | `A1` | Planned for the Assignment 1 release |
 | `A2` | Deferred to the Assignment 2 iteration |
-| `approved` | Issue has passed team approval and is ready to be claimed |
-| `blocked` | Cannot proceed until a dependency is resolved |
 | `frontend` | UI and user experience work |
 | `backend` | Java application logic and data model |
 | `security` | Raised by Snyk or otherwise security-related |
