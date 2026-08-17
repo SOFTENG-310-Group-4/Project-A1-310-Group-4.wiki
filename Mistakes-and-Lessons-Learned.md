@@ -1,7 +1,7 @@
 The team is learning the required GitHub workflow during this project. Where we got something wrong, we record it here honestly, along with why it happened and what we changed so it doesn't happen again.
  
 ## Log
- 
+
 ### 6th August 2026: Pull requests merged without a formal approving review
 
 **What happened:** Two pull requests were merged after a team member left a comment on them, but without an approving review being submitted through GitHub's review interface.
@@ -24,7 +24,7 @@ Things the team agreed to be careful about, based on the workflow requirements:
 - Squash commits and resolve conflicts before merging, not after.
 - Rebase onto `upstream/main` regularly rather than at the end of a long running branch.
 - Only one claimed open issue per person at a time.
-
+---
 ### 6th August 2026 - Issue closed accidentally when a pull request was merged
 
 **What happened:** Issue was closed automatically when pull request was merged, even though the work described in the issue was not finished.
@@ -37,3 +37,15 @@ Things the team agreed to be careful about, based on the workflow requirements:
 1. Reopened documentation issue and added a comment recording why it was closed early and what work remains.
 2. Agreed that closing keywords (`closes`, `fixes`, `resolves`) are only used when a pull request completes an issue in full. 
 3. Agreed that large issues are split into smaller issues up front, so that each pull request maps to exactly one issue it can genuinely close.
+---
+### 7th August 2026 - Creator of pull request accidentally merged the request themselves
+
+**What happened:** Tevita accidentally merged a pull request himself without the required approval from another team member.
+
+**Why:** Miscommunication made the team workflow not understood by all team members. Also, the pull request status was not clearly communicated to the team, so other members were not aware that the pull request was up and ready for review and approval at the time.
+
+**Impact:** The pull request was merged without following the agreed upon approval process. This briefly disrupted team coordination, as other members were never provided the opportunity to review the pull request prevent this mistake.
+
+**Corrective action:**
+1. Created a shared communication channel where team members post their pull requests whenever they create one, so others are aware when one is ready to be reviewed.
+2. Team meeting to recall that the pull request owner must wait for another team member to review and approve their request before its merged. In addition, made it clear that the pull request creator should not merge their own requests.
