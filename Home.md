@@ -24,8 +24,7 @@
 </p>
 
 <p>
-  Built in <strong>Java</strong>, with <strong>CSS</strong> for styling and
-  <strong>Figma</strong> used for front-end design work. Where AI features
+  Built with a <strong>Java</strong> (Spring Boot) backend and a <strong>React</strong> (Vite) frontend, styled with plain <strong>CSS</strong>. Where AI features
   are used, they are used responsibly and documented in the relevant issue.
 </p>
 
@@ -136,17 +135,6 @@ Mistakes and Lessons Learned
     </a>
   </li>
 
-  <li>
-    <strong>Course:</strong> SOFTENG 310, University of Auckland
-  </li>
-
-  <li>
-    <strong>Team size:</strong> 6
-  </li>
-
-  <li>
-    <strong>Language / stack:</strong> Java, CSS, Figma (design), Maven for dependency management
-  </li>
 
   <li>
     <a href="https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/blob/main/LICENSE">
@@ -154,9 +142,6 @@ Mistakes and Lessons Learned
     </a>
   </li>
 
-  <li>
-    <strong>Current release:</strong> <strong>vX.X.X</strong>
-  </li>
 </ul>
 
 </body>
