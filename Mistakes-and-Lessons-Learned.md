@@ -10,7 +10,7 @@ The team is learning the required GitHub workflow during this project. Where we 
 
 **Impact:** No harm to the codebase, both changes had been read by another member and were correct, but the prescribed review workflow was not followed and the approvals are not recorded in the pull request history.
 
-**Corrective action:**
+**Corrective actions:**
 1. Repository permissions were raised so that every member can submit reviews and merge once approval is given.
 2. Clarified at the Week 3 meeting that approval means submitting a review with the **Approve** option selected; a comment alone is not approval.
  
@@ -33,19 +33,31 @@ Things the team agreed to be careful about, based on the workflow requirements:
 
 **Impact:** The issue disappeared from the open list and the remaining work was briefly untracked. This was before coding stage, so no code was affected.
 
-**Corrective action:**
+**Corrective actions:**
 1. Reopened documentation issue and added a comment recording why it was closed early and what work remains.
 2. Agreed that closing keywords (`closes`, `fixes`, `resolves`) are only used when a pull request completes an issue in full. 
 3. Agreed that large issues are split into smaller issues up front, so that each pull request maps to exactly one issue it can genuinely close.
 ---
 ### 7th August 2026 - Creator of pull request accidentally merged the request themselves
 
-**What happened:** Tevita accidentally merged a pull request himself without the required approval from another team member.
+**What happened:** A team member accidentally merged a pull request themselves without the required approval from another team member.
 
 **Why:** Miscommunication made the team workflow not understood by all team members. Also, the pull request status was not clearly communicated to the team, so other members were not aware that the pull request was up and ready for review and approval at the time.
 
 **Impact:** The pull request was merged without following the agreed upon approval process. This briefly disrupted team coordination, as other members were never provided the opportunity to review the pull request prevent this mistake.
 
-**Corrective action:**
+**Corrective actions:**
 1. Created a shared communication channel where team members post their pull requests whenever they create one, so others are aware when one is ready to be reviewed.
 2. Team meeting to recall that the pull request owner must wait for another team member to review and approve their request before its merged. In addition, made it clear that the pull request creator should not merge their own requests.
+---
+### 13th August 2026 - Merged code that failed to compile
+
+**What happened:** While testing and merging subsequent pull requests, a false positive during testing resulted in a merge that caused the main repository to have a compilation error.
+
+**Why:** During code review testing, the backend database was not restarted after resolving some merge conflicts. As a result, the testing environment was based on the codebase state before the conflicts were introduced, leading to a false postiive test result.
+
+**Impact:** Code that was in the main workspace had a compilation error, requiring development to be temporarily paused to identify the cause of the problem.
+
+**Corrective actions:**
+1. Created a bug issue to immediately solve the code compiling error.
+2. When resolving future merge conflicts, ensure that both the backend and frontend servers are restarted so that testing is done in the correct state.
