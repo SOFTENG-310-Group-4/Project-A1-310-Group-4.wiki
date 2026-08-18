@@ -21,7 +21,7 @@
 
 Contributions are listed by member, with the associated issue numbers. Where more than one person worked on an issue, all contributors are listed.
 
-### Taka: 
+### Takahiro: 
 - **Documentation:** Licence (#1), added `refactor` and `test coverage` labels and documented them in the contributor guidelines (#51, #52)
 - **Backend:** Seed data, 30-50 NZ grocery items across Woolworths, PAK'nSAVE and New World, with dietary tags (#10)
 - **Tooling:** Snyk setup, Sonar setup
@@ -30,24 +30,27 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 - **Documentation:** Wiki setup and all wiki pages (#1)
 - **Backend:** Product search endpoint with name and dietary tag filtering (#14)
 - **Frontend:** Dietary filter checkbox grid (#32)
+- **Testing:** Unit tests for previously untested frontend components, hooks and utilities (#59)
 
 ### Tevita: 
 - **Documentation:** Feature request and issue templates (#1)
-- **Frontend:** Product display container component (#31)
+- **Frontend:** Product display container component (#31); stopped more basket rows being added than there are filtered products available (#47)
 
 ### Wayne: 
 - **Documentation:** Bug report template (#1), fixed template detection so it appears when creating an issue (#13)
-- **Backend:** Cart price comparison across supermarkets, including stock availability and cheapest basket logic (#15)
+- **Backend:** Cart price comparison across supermarkets, including stock availability and cheapest basket logic (#15); unit tests for backend services and DTOs (#60)
 - **Frontend:** Virtual cart display with add and remove quantity (#33)
 
 ### Bryan: 
 - **Documentation:** README (#1), relocated the bug report template to the correct folder (#11)
 - **Backend:** Initial Spring Boot project setup, Java 17, package structure (#6); fixed server-side compilation failure (#38)
-- **Frontend:** Initial Vite + React project setup in `client` (#16, refactored into single components, separating data fetching, cart state and basket sync (#53)
+- **Frontend:** Initial Vite + React project setup in `client` (#16), refactored into single-purpose components, separating data fetching, cart state and basket sync (#53); automatic cleanup of empty basket rows on filter change and comparison (#48)
+- **Maintainability:** Section headers and grouped styles in `index.css` (#66)
 
 ### Jeffrey: 
 - **Documentation:** Contributor guidelines (#1)
 - **Backend:** JPA entity models, `Product`, `StorePrice` and related entities, with initial example rows (#9)
+- **Frontend:** Prevented duplicate product entries across basket rows (#44)
 
 ## Contributions by feature
 
@@ -61,6 +64,10 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 | Cart and price comparison | #15, #33 | Wayne |
 | Frontend setup and product display and refactor | #16, #31, #53 | Bryan, Tevita |
 | Contributor guidelines and label documentation | #1, #51, #52 | Jeffrey, Taka |
+| Basket row validation and cleanup | #44, #47, #48 | Jeffrey, Tevita, Bryan |
+| Frontend test coverage | #59 | Mansher |
+| Backend test coverage | #60 | Wayne |
+| Code readability and maintainability | #53, #66 | Bryan |
 
 ## Merge access
 
