@@ -27,7 +27,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 - **Tooling:** Snyk setup, Sonar setup
 
 ### Mansher: 
-- **Documentation:** Wiki setup and all wiki pages (#1)
+- **Documentation:** Wiki setup and wiki pages (#1)
 - **Backend:** Product search endpoint with name and dietary tag filtering (#14)
 - **Frontend:** Dietary filter checkbox grid (#32)
 - **Testing:** Unit tests for previously untested frontend components, hooks and utilities (#59)
