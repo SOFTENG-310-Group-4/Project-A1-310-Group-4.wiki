@@ -34,7 +34,8 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 
 ### Tevita: 
 - **Documentation:** Feature request and issue templates (#1)
-- **Frontend:** Product display container component (#31); stopped more basket rows being added than there are filtered products available (#47)
+- **Frontend:** Product display container component (#31)
+- Stopped more basket rows being added than there are filtered products available (#47)
 
 ### Wayne: 
 - **Documentation:** Bug report template (#1), fixed template detection so it appears when creating an issue (#13)
