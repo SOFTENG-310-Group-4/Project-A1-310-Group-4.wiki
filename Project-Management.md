@@ -86,6 +86,7 @@ Reviewers are expected to:
 - check the code is readable, commented where non-obvious, and consistent with the rest of the codebase
 - check tests were added or updated for the change
 - leave constructive comments, say what is wrong and suggest a direction
+
 Bugs found in review are fixed on the same branch before the pull request is approved; a new issue is not needed for these. Do not merge until approval has been given.
  
 Approval means submitting a review with the **Approve** option selected under **Files changed → Review changes**. A comment on a pull request is not an approval.
