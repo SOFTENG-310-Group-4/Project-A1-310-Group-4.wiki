@@ -4,7 +4,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-28th July 2026, 2:00 PM (online)
+## 28th July 2026, 2:00 PM (online)
  
 **Absences:** None recorded
  
@@ -29,7 +29,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-4th August 2026, 2:00 PM (Level 3 Engineering and online)
+## 4th August 2026, 2:00 PM (Level 3 Engineering and online)
  
 **Absences:** None recorded
  
@@ -57,7 +57,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-6th August 2026, 3:00 PM (Level 3 Engineering and online)
+## 6th August 2026, 3:00 PM (Level 3 Engineering and online)
  
 **Absences:** Tevita
  
@@ -85,7 +85,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 | Create issues for the search and comparison features | All | 11/08/26 |
 ---
 
-8th August 2026, 2:00 PM (online)
+## 8th August 2026, 2:00 PM (online)
 
 **Absences:** Tevita, Mansher, Wayne
 
@@ -105,7 +105,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-9th August 2026, 2:00 PM (online)
+## 9th August 2026, 2:00 PM (online)
 
 **Absences:** Tevita
 
@@ -123,7 +123,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-10th August 2026, 2:00 PM (in person)
+## 10th August 2026, 2:00 PM (in person)
 
 **Absences:** None recorded
 
@@ -140,7 +140,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-11th August 2026, 2:00 PM (online and in person)
+## 11th August 2026, 2:00 PM (online and in person)
 
 **Absences:** None recorded
 
@@ -175,7 +175,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-13th August 2026, 2:00 PM (online)
+## 13th August 2026, 2:00 PM (online)
 
 **Absences:** Mansher, Jeffrey
 
@@ -225,7 +225,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-16th August 2026, 2:00 PM (online)
+## 16th August 2026, 2:00 PM (online)
 
 **Absences:** Tevita
 
