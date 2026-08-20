@@ -4,7 +4,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 2 - 28th July 2026, 2:00 PM (online)
+28th July 2026, 2:00 PM (online)
  
 **Absences:** None recorded
  
@@ -29,7 +29,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 3 - 4th August 2026, 2:00 PM (Level 3 Engineering and online)
+4th August 2026, 2:00 PM (Level 3 Engineering and online)
  
 **Absences:** None recorded
  
@@ -57,7 +57,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
  
 ---
  
-## Week 3 - 6th August 2026, 3:00 PM (Level 3 Engineering and online)
+6th August 2026, 3:00 PM (Level 3 Engineering and online)
  
 **Absences:** Tevita
  
@@ -85,7 +85,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 | Create issues for the search and comparison features | All | 11/08/26 |
 ---
 
-## Week 3 - 8th August 2026, 2:00 PM (online)
+8th August 2026, 2:00 PM (online)
 
 **Absences:** Tevita, Mansher, Wayne
 
@@ -105,7 +105,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-## Week 3 - 9th August 2026, 2:00 PM (online)
+9th August 2026, 2:00 PM (online)
 
 **Absences:** Tevita
 
@@ -123,7 +123,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-## Week 4 - 10th August 2026, 2:00 PM (in person)
+10th August 2026, 2:00 PM (in person)
 
 **Absences:** None recorded
 
@@ -140,7 +140,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-## Week 4 - 11th August 2026, 2:00 PM (online and in person)
+11th August 2026, 2:00 PM (online and in person)
 
 **Absences:** None recorded
 
@@ -175,7 +175,7 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 
 ---
 
-## Week 4 - 13th August 2026, 2:00 PM (online)
+13th August 2026, 2:00 PM (online)
 
 **Absences:** Mansher, Jeffrey
 
@@ -222,3 +222,30 @@ The team meets weekly. Minutes are recorded here. Any decision that changes how 
 | Add test cases for the virtual cart add/remove functions | Everyone |
 | Review and improve existing test cases | Everyone |
 | Generate A2 issue ideas and add them to GitHub | Everyone, before Monday |
+
+---
+
+16th August 2026, 2:00 PM (online)
+
+**Absences:** Tevita
+
+### Agenda
+- Project discussion
+
+### Deadlines discussed
+- Assignment 1 due 21 August 2026, 6:00 PM
+
+### Decisions and completed items
+- **Added a documentation channel** to the team's communication tools, so documentation problems can be raised and resolved separately from general project discussion.
+- Agreed that Tevita takes issue #47, limiting the number of basket rows to the number of filtered products available.
+- Remaining A1 work assigned across the team, covering test coverage on both halves of the application, the contributor guidelines update, and the CSS refactor.
+
+### Actions
+
+| Action | Owner |
+|---|---|
+| Frontend test coverage | Mansher |
+| Backend test coverage | Wayne |
+| Contributor guidelines update | Jeffrey |
+| `index.css` refactor with section headers | Bryan |
+| Basket row limit (#47) | Tevita |
