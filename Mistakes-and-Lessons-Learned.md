@@ -61,3 +61,16 @@ Things the team agreed to be careful about, based on the workflow requirements:
 **Corrective actions:**
 1. Created a bug issue to immediately solve the code compiling error.
 2. When resolving future merge conflicts, ensure that both the backend and frontend servers are restarted so that testing is done in the correct state.
+---
+
+### 18th August 2026 - Merge commit created instead of rebasing
+
+**What happened:** While updating the contributor guidelines, `git merge upstream/main` was run instead of `git rebase upstream/main`. This created a new merge commit (`bb7f9c6`) rather than replaying the work on top of the latest `main`, which does not follow the workflow set out in the assignment specification. The commit appears empty because the incoming changes were overwritten during conflict resolution.
+
+**Why:** The difference between merging and rebasing when bringing a branch up to date was not fully understood. Merge was the more familiar command, and the consequence, an extra merge commit and a tangled history rather than a linear one, was not obvious until after the fact.
+
+**Impact:** No work was lost, but the commit history contains a merge commit that the prescribed workflow is designed to avoid, and the commit itself carries no changes.
+
+**Corrective actions:**
+1. Agreed to use `git rebase upstream/main` rather than `git merge upstream/main` when updating a feature branch, so history stays linear.
+2. Agreed to rebase regularly during a piece of work rather than only at the end, so conflicts are resolved a few at a time and are less likely to result in changes being overwritten.
