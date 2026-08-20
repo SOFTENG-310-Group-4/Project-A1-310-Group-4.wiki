@@ -66,6 +66,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 | Frontend setup and product display and refactor | #16, #31, #53 | Bryan, Tevita |
 | Contributor guidelines and label documentation | #1, #51, #52 | Jeffrey, Taka |
 | Basket row validation and cleanup | #44, #47, #48 | Jeffrey, Tevita, Bryan |
+| Basket content persists across sesssions | #74 | Bryan |
 | Frontend test coverage | #59 | Mansher |
 | Backend test coverage | #60 | Wayne |
 | Code readability and maintainability | #53, #66 | Bryan |
