@@ -1,13 +1,22 @@
 # Snyk wiki page
-Our Snyk integration, as of 20/08/2026, runs automatically with each pull request. It consists of 7 issues with no supported fix and 3 issues that are labelled as fixable, but because they are dependencies Snyk cannot manage, they are also unfixable. See screenshots below: 
+## Overview
+Our project has Snyk integrated to automatically detect security vulnerabilities in dependency files. The integration runs automatically with each pull request, allowing any vulnerabilities to be detected during development workflow.
 
-### Unsupported Dependencies 
-<img width="1000" height="430" alt="image" src="https://github.com/user-attachments/assets/05162fad-62fc-4a54-ad52-9eff7b90e0c1" />
-(open image in new tab for a better view)
+## Current Status
+As of 21<sup>st</sup> August 2026, Snyk reports 10 issues in this project. All of these issues are associated with dependencies in `server/pom.xml`. No issues have been identified in `client/package.json`.
 
-### Hovering over the upgrade button leads to this pop-up:
-<img width="442" height="125" alt="image" src="https://github.com/user-attachments/assets/01e087ad-466b-49e5-8aad-9c04ba235f62" />
+Although 3 of the flagged issues have been categorised as "fixable", none of them are able to be resolved through Snyk in this repository. Additionally, all of the current issues cannot trigger Snyk's automatic pull request fix feature, as these are not vulnernabilities with automated fixes supported by Snyk.
+
+**Note:** With the assignment brief considered, our team has considered manually fixing vulnerabilities as a low priority in this project.
+
+### Externally Managed Vulnerabilities:
+The following snippet shows the issues classified as fixable:
+<img width="700" height="270" alt="image" src="https://github.com/user-attachments/assets/d2a2dd7c-fd55-4ca5-b178-ae0dbd5f414d" />
+While the issues are identified as fixable, Snyk is unable to execute the solution. This is because the associated dependencies are managed externally and its version is outside the scope of this repository.
+Hovering over the upgrade button leads to this pop-up:
+<img width="400" height="110" alt="image" src="https://github.com/user-attachments/assets/3f4ed4fc-8d76-4a08-a6c3-b6e550cb37e2" />
 
 ### Unsupported Snyk Vulnerabilities:
-<img width="1000" height="715" alt="image" src="https://github.com/user-attachments/assets/7dbf4920-962a-4c12-bff8-6a3bddc71cec" />
-(open image in new tab for a better view)
+The following snippet shows the unsupported vulnerabilities:
+<img width="700" height="380" alt="image" src="https://github.com/user-attachments/assets/70338c24-6a64-495a-97fd-ed17a1196500" />
+
