@@ -12,7 +12,9 @@ Although 3 of the flagged issues have been categorised as "fixable", none of the
 ### Externally Managed Vulnerabilities:
 The following snippet shows the issues classified as fixable:
 <img width="700" height="270" alt="image" src="https://github.com/user-attachments/assets/d2a2dd7c-fd55-4ca5-b178-ae0dbd5f414d" />
+
 While the issues are identified as fixable, Snyk is unable to execute the solution. This is because the associated dependencies are managed externally and its version is outside the scope of this repository.
+
 Hovering over the upgrade button leads to this pop-up:
 <img width="400" height="110" alt="image" src="https://github.com/user-attachments/assets/3f4ed4fc-8d76-4a08-a6c3-b6e550cb37e2" />
 
