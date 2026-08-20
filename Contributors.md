@@ -24,7 +24,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 ### Takahiro: 
 - **Documentation:** Licence (#1), added `refactor` and `test coverage` labels and documented them in the contributor guidelines (#51, #52)
 - **Backend:** Seed data, 30-50 NZ grocery items across Woolworths, PAK'nSAVE and New World, with dietary tags (#10)
-- **Tooling:** Snyk setup, Sonar setup
+- **Tooling:** Sonar suite integration for continuous static analysis (#21), Snyk setup
 
 ### Mansher: 
 - **Documentation:** Wiki setup and wiki pages (#1)
@@ -69,6 +69,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 | Frontend test coverage | #59 | Mansher |
 | Backend test coverage | #60 | Wayne |
 | Code readability and maintainability | #53, #66 | Bryan |
+| Code quality and security tooling | #21 | Taka |
 
 ## Merge access
 
