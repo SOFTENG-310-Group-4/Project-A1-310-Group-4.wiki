@@ -46,7 +46,7 @@ Contributions are listed by member, with the associated issue numbers. Where mor
 - **Documentation:** README (#1), relocated the bug report template to the correct folder (#11)
 - **Backend:** Initial Spring Boot project setup, Java 17, package structure (#6); fixed server-side compilation failure (#38)
 - **Frontend:** Initial Vite + React project setup in `client` (#16), automatic cleanup of empty basket rows on filter change and comparison (#48), basket content persists on different sessions (#74)
-- **Maintainability:** Section headers and grouped styles in `index.css` (#66), refactored App.jsx into single-purpose components, separating data fetching, cart state and basket sync (#53)
+- **Maintainability:** Section headers and grouped styles in `index.css` (#66), refactored `App.jsx` into single-purpose components, separating data fetching, cart state and basket sync (#53)
 
 ### Jeffrey: 
 - **Documentation:** Contributor guidelines (#1)
