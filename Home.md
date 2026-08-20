@@ -110,6 +110,15 @@ Mistakes and Lessons Learned
 </td>
 </tr>
 
+<tr>
+<td>See the Snyk wiki</td>
+<td>
+<a href="https://github.com/SOFTENG-310-Group-4/Project-A1-310-Group-4/wiki/_Snyk">
+Snyk wiki
+</a>
+</td>
+</tr>
+
 </table>
 
 <hr>
