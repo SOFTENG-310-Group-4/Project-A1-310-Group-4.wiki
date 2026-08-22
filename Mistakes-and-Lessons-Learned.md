@@ -74,3 +74,21 @@ Things the team agreed to be careful about, based on the workflow requirements:
 **Corrective actions:**
 1. Agreed to use `git rebase upstream/main` rather than `git merge upstream/main` when updating a feature branch, so history stays linear.
 2. Agreed to rebase regularly during a piece of work rather than only at the end, so conflicts are resolved a few at a time and are less likely to result in changes being overwritten.
+
+---
+### Throughout the project: Changes committed without an associated issue
+
+**What happened:** On several occasions, small changes were committed directly to `main` on the upstream repository without an issue being created first and without going through the prescribed workflow. These changes should have been made on a feature branch in the contributor's own fork and submitted as a pull request for review before being merged. The changes themselves were mostly minor documentation edits, configuration tweaks, and one line fixes, but the specification requires all code and documentation contributions to be associated with an open issue and to pass through peer review.
+
+**Why:** The overhead of creating an issue felt disproportionate to the size
+of the change, particularly when the fix was obvious and took a couple of
+minutes. It was easier to commit the change while it was in front of us than
+to stop, write it up, wait for it to be approved, and claim it. 
+
+**Impact:** No harm to the codebase, and the changes themselves were correct.
+However, the work is not traceable through the issue tracker.
+
+**Corrective actions:**
+Agreed that an issue is created for every contribution regardless of size,
+   including documentation and configuration changes, and that a small change
+   is not a reason to skip the step.
